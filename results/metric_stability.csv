@@ -1,0 +1,12 @@
+metric,label,split_half_r,season_reliability,half_minutes
+xt,xT added (passes + carries),0.65,0.788,1003.46
+prog_pass,Progressive passes,0.775,0.873,1003.46
+prog_carry,Progressive carries,0.78,0.877,1003.46
+f3_entries,Final-third entry passes,0.708,0.829,1003.46
+key_pass,Key passes,0.727,0.842,1003.46
+xa,Expected assists (xA),0.744,0.853,1003.46
+op_xg,Open-play xG,0.461,0.631,1003.46
+pass_pct,Pass completion %,0.889,0.941,1003.46
+padj_tkl_int,PAdj tackles + interceptions,0.569,0.725,1003.46
+padj_pressures,PAdj pressures,0.853,0.921,1003.46
+padj_recoveries,PAdj ball recoveries,0.685,0.813,1003.46

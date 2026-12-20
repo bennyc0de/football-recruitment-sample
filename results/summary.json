@@ -1,0 +1,14 @@
+{
+  "players screened (CM, >=900 min)":71,
+  "k (roles)":5,
+  "silhouette by k":{
+    "2":0.258,
+    "3":0.191,
+    "4":0.186,
+    "5":0.22,
+    "6":0.203
+  },
+  "bootstrap ARI mean":0.612,
+  "bootstrap ARI 5th pct":0.389,
+  "target":"Blaise Matuidi"
+}
